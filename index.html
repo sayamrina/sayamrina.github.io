@@ -237,6 +237,23 @@ footer { border-top: 1px solid var(--rule); padding: 20px 0 40px; font: 400 14px
     </div>
 
     <div class="proj-grid">
+    <article class="proj" id="p-sdm" data-cat="ai apps">
+      <img src="img/safe_data_migration.jpg" alt="SDM app header: counters showing 47,509 records in the legacy export, 46,610 migrated, 899 rejected in red and 733 planted errors detected" loading="lazy">
+      <div>
+        <h3>SDM – Safe Data Migration</h3>
+        <p class="kind">Data migration test bench, AI-assisted mapping and log analysis</p>
+        <p>A test bench for moving an energy utility's master data into a new system, with synthetic data from a fictional utility. A declarative YAML model drives the mapping, fixed rules check every record, each trial run is reconciled and documented in a test protocol, and every rejected record lands in an error list with a reason. A language model suggests the field mapping for a person to approve and summarises the run logs into causes.</p>
+        <ul>
+          <li>Trial run 2 finds 733 of 734 planted errors of 10 types with 0 false alarms; 47,509 rows = 46,610 loaded + 899 rejected</li>
+          <li>Reconciliation caught trial run 1 losing 196,540 kWh of consumption, which the revised model fixed</li>
+          <li>AI mapping of 33 fields with BM25 retrieval: gpt-5.6-luna 100% at about half a cent per run; gpt-4o-mini 81.8% without a table hint and more confident when wrong</li>
+        </ul>
+        <p class="stack">Python, LLMs with retrieval (BM25), declarative YAML mapping, rule-based checks, SQLite, pytest, Docker, GitHub Actions, Streamlit</p>
+        <div class="actions"><a class="btn solid" href="https://safe-data-migration.streamlit.app/">Live app</a><a class="btn" href="https://sayamrina.github.io/safe-data-migration/">Project page</a><a class="btn" href="https://github.com/sayamrina/safe-data-migration">Code</a></div>
+      </div>
+      <p class="proof"><mark>733 of 734</mark><br>planted errors found, nothing lost in reconciliation</p>
+    </article>
+
     <article class="proj" id="p-erm2" data-cat="ai apps">
       <img src="img/erm_tutor_2.jpg" alt="ERM Tutor-AI 2: an answer about t-test and ANOVA with numbered citations, next to a panel with the cited lecture passages" loading="lazy">
       <div>
